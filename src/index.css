@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom retro gaming styles */
+kbd {
+  box-shadow: 0 2px 0 0 rgba(0,0,0,0.6);
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: translateY(0) rotate(3deg); }
+  50% { transform: translateY(-4px) rotate(-1deg); }
+}
+
+.animate-wiggle {
+  animation: wiggle 2.5s ease-in-out infinite;
+}
+

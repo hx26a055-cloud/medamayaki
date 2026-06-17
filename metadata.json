@@ -1,0 +1,6 @@
+{
+  "name": "目玉焼き vs 爪楊枝 インベーダー",
+  "description": "目玉焼き（敵）と爪楊枝（プレイヤー）が朝食のテーブルで戦う、爽快なインベーダー風シューティングゲーム。様々な目玉焼きの攻撃を避け、調味料のパワーアップを駆使して勝利を目指しましょう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
